@@ -10,7 +10,13 @@ $("chu-anh").textContent = NOI_DUNG.chuDuoiAnh;
 
 function themDoan(chu, dam) {
   const p = document.createElement("p");
-  p.textContent = chu;
+  // Chữ nằm giữa hai cặp ** thì in đậm
+  chu.split("**").forEach((phan, i) => {
+    if (i % 2 === 0) return p.append(phan);
+    const b = document.createElement("b");
+    b.textContent = phan;
+    p.append(b);
+  });
   if (dam) p.className = "dam";
   $("thu-cuon").append(p);
 }

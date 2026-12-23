@@ -157,7 +157,7 @@ body:not([data-canh="dong"]) .nap { transform: perspective(700px) rotateX(180deg
 }
 .thu-cuon:focus-visible { outline-offset: 0; }
 .thu-cuon p + p { margin-top: .55em; }
-.thu-cuon .dam { font-weight: 600; }
+.thu-cuon .dam, .thu-cuon b { font-weight: 600; }
 
 .buom { position: absolute; width: calc(40 * var(--u)); animation: vo-canh 3.4s ease-in-out infinite; }
 .buom-phai { right: calc(-16 * var(--u)); top: calc(-25 * var(--u)); }

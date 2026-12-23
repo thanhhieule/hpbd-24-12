@@ -12,16 +12,19 @@ const NOI_DUNG = {
   thiepDong2: `Như Quìn vk iu`,
 
   // Dòng đầu lá thư (chữ đậm)
-  thuMoDau: `Gửi Như Quìn - vk iu 💗`,
+  thuMoDau: `Gửi vk iu ❤️`,
 
   // Các đoạn của lá thư. Thêm đoạn mới: thêm một dòng `...`, vào danh sách.
+  // Muốn in đậm một phần thì đặt giữa hai cặp dấu sao: **chữ đậm**
   thuCacDoan: [
-    `Happy birthday vk iuuuu 🎂✨ Vậy là bà xã lại thêm một tuổi mới rồi nha. Chúc bà xã tuổi mới lúc nào cũng xinh, vui vẻ, nhiều tiền, nhiều may mắn và đặc biệt là luôn được yêu thương thật nhiều. Mong những điều bà xã mong muốn đều sẽ thành hiện thực, chuyện buồn thì cho qua, chuyện vui thì nhớ giữ lại thật lâu nhaaa.`,
-    `Cảm ơn bà xã vì đã luôn là một người thật đặc biệt và cùng nhau tạo nên thật nhiều kỷ niệm đáng nhớ. Tuổi mới cứ vô tư, cứ vui, cứ làm những điều mình thích và đừng tự tạo áp lực cho bản thân quá nhé.`,
+    `Có lẽ vì hạnh phúc vốn không có hình dạng nên ông trời mới đưa em đến bên anh, để anh cảm nhận thế nào là trọn vẹn.`,
+    `Chúc em có một ngày thật vui vẻ, ấm áp và nhẹ nhàng. Anh mong tuổi mới sẽ mang đến cho em nhiều điều tốt đẹp, từ công việc, cuộc sống cho đến những ước mơ mà em đang theo đuổi. Mong em luôn vững vàng và cũng **đừng quên dành thời gian để nghỉ ngơi, thư giãn một chút nhé.**`,
+    `Anh hy vọng tuổi mới của em sẽ ít áp lực hơn, ít mệt mỏi hơn. Em xứng đáng với những điều tốt đẹp nhất.`,
+    `Cảm ơn em vì đã xuất hiện trong cuộc sống của anh.`,
   ],
 
   // Đoạn cuối lá thư (chữ đậm)
-  thuKet: `Chúc vk iu sinh nhật vui vẻ, tuổi mới thật rực rỡ, hạnh phúc và ngày càng xinh đẹp hơn nhaaa! 🥳💐 Thương bà xã nhiều nhiều!`,
+  thuKet: `Anh yêu em nhìuuu.. 520 ❤️`,
 
   // Ảnh polaroid: chép ảnh vào thư mục "anh", đặt tên anh-1.jpg là tự hiện.
   // Có nhiều ảnh thì thêm vào đây, ví dụ: ["anh/anh-1.jpg", "anh/anh-2.jpg"]
