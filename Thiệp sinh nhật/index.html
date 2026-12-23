@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <title>Chúc mừng sinh nhật</title>
+  <link rel="icon" href="hinh/hoa.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- data-canh: cảnh đang hiện. "dong" = phong bì đóng, "thiep" = thiệp trượt ra, "thu" = lá thư -->
+<body data-canh="dong">
+
+  <button id="nut-nhac" class="nut-nhac" type="button" aria-label="Tắt nhạc" aria-pressed="true">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="loa" d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>
+      <path class="song" d="M15 9a4.2 4.2 0 0 1 0 6M17.6 6.6a7.6 7.6 0 0 1 0 10.8"/>
+      <path class="gach" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/>
+    </svg>
+  </button>
+
+  <main class="san-khau">
+    <div class="phong-bi" aria-hidden="true">
+      <div class="lung"></div>
+
+      <svg class="nap" viewBox="0 0 220 84">
+        <path class="nap-giay" d="M0 0H220L118 80Q110 86 102 80Z"/>
+        <path class="trai-tim" d="M110 84C98 75 95 69 98 64.500C101 60 107 61 110 66C113 61 119 60 122 64.500C125 69 122 75 110 84Z"/>
+      </svg>
+
+      <img class="hoa hoa-trai" src="hinh/hoa.svg" alt="">
+      <img class="hoa hoa-phai" src="hinh/hoa.svg" alt="">
+
+      <div class="thiep">
+        <span id="thiep-1"></span>
+        <span id="thiep-2"></span>
+      </div>
+    </div>
+
+    <article class="thu" id="thu">
+      <img class="buom buom-phai" src="hinh/buom.svg" alt="">
+      <img class="buom buom-trai" src="hinh/buom.svg" alt="">
+      <div class="thu-cuon" id="thu-cuon" tabindex="0" role="region" aria-label="Lá thư"></div>
+    </article>
+
+    <!-- Mặt trước phong bì nằm trên thiệp và thư để che phần còn ở bên trong -->
+    <svg class="mat-truoc" viewBox="0 0 220 136" aria-hidden="true">
+      <path class="mat-giay" d="M0 0L102 46Q110 50 118 46L220 0V132Q220 136 216 136H4Q0 136 0 132Z"/>
+      <path class="nep-gap" d="M2 134L92 60M218 134L128 60"/>
+    </svg>
+
+    <img class="bo-hoa" src="hinh/bo-hoa.svg" alt="">
+
+    <button class="polaroid" id="polaroid" type="button" aria-label="Xem ảnh lớn">
+      <span class="khung-anh"><span class="cho-anh">Ảnh hai đứa<br>để ở đây</span></span>
+      <span class="chu-anh" id="chu-anh"></span>
+    </button>
+
+    <button class="cham" id="cham" type="button"><span id="goi-y"></span></button>
+    <button class="xem-lai" id="xem-lai" type="button">Xem lại từ đầu</button>
+  </main>
+
+  <div class="canh-hoa" id="canh-hoa" aria-hidden="true"></div>
+
+  <dialog class="anh-lon" id="anh-lon" aria-label="Ảnh">
+    <button type="button" id="dong-anh" aria-label="Đóng ảnh">×</button>
+    <img id="anh-lon-img" alt="Ảnh kỷ niệm">
+    <p id="anh-lon-so"></p>
+  </dialog>
+
+  <audio id="nhac" loop preload="auto"></audio>
+
+  <script src="noi-dung.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
