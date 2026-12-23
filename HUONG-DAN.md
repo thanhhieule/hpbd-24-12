@@ -7,8 +7,7 @@
 | Muốn đổi | Làm ở đâu |
 | --- | --- |
 | Tên, lời chúc, chữ dưới ảnh | `noi-dung.js` |
-| Ảnh polaroid | Chép ảnh vào thư mục `anh`, đặt tên `anh-1.jpg` |
-| Thêm nhiều ảnh | Chép thêm ảnh, rồi thêm tên vào mục `anh` trong `noi-dung.js` |
+| Ảnh polaroid | Chép ảnh vào thư mục `anh`, rồi ghi tên vào mục `anh` trong `noi-dung.js`. Ảnh đứng đầu hiện trên thiệp |
 | Nhạc nền | Chép đè `nhac/nhac.mp3` bằng bài khác, giữ nguyên tên |
 | Màu | Mục `:root` ở đầu `style.css` |
 | Hoa, bướm | Thư mục `hinh` |

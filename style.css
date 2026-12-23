@@ -24,7 +24,8 @@
   :root { --u: min(100vw / 360, 100svh / 640, 1.35px); }
 }
 
-* { box-sizing: border-box; margin: 0; }
+/* touch-action: chặn chạm đúp làm phóng to trang trên iPhone, vẫn cho phóng bằng hai ngón */
+* { box-sizing: border-box; margin: 0; touch-action: manipulation; }
 html, body { height: 100%; }
 body {
   display: grid;

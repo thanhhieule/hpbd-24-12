@@ -1,1 +1,1 @@
-Chép ảnh vào thư mục này và đặt tên anh-1.jpg
+Chép ảnh vào thư mục này rồi ghi tên ảnh vào mục "anh" trong noi-dung.js
