@@ -29,7 +29,7 @@ const NOI_DUNG = {
   // Ảnh polaroid: chép ảnh vào thư mục "anh", đặt tên anh-1.jpg là tự hiện.
   // Có nhiều ảnh thì thêm vào đây, ví dụ: ["anh/anh-1.jpg", "anh/anh-2.jpg"]
   // Chạm vào ảnh trên thiệp để xem lớn và chuyển ảnh.
-  anh: ["anh/anh-1.jpg"],
+  anh: ["anh/anh-1.jpg", "anh/anh-2.jpg", "anh/anh-3.jpg"],
 
   // Dòng chữ nhỏ dưới ảnh
   chuDuoiAnh: `24.12.2002 ♡`,
