@@ -9,7 +9,7 @@ const NOI_DUNG = {
 
   // Tấm thiệp trượt ra khỏi phong bì
   thiepDong1: `Happy Birthday`,
-  thiepDong2: `Như Quìn vk iu`,
+  thiepDong2: `Như Quìn`,
 
   // Dòng đầu lá thư (chữ đậm)
   thuMoDau: `Gửi vk iu ❤️`,
